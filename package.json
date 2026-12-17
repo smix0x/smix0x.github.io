@@ -1,0 +1,30 @@
+{
+  "name": "cybersecurity-portfolio",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node server",
+    "build": "tsc && npm run build:client && npm run build:server",
+    "build:client": "vite build --outDir dist/client",
+    "build:server": "vite build --ssr src/entry-server.ts --outDir dist/server",
+    "preview": "cross-env NODE_ENV=production node server"
+  },
+  "dependencies": {
+    "autoprefixer": "^10.7.1",
+    "compression": "^1.8.1",
+    "express": "^5.2.1",
+    "framer-motion": "^15.0.3",
+    "lucide-react": "^1.94.0",
+    "postcss": "^8.5.35",
+    "sirv": "^3.0.2",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.5.0",
+    "cross-env": "^10.1.0",
+    "typescript": "~6.0.3",
+    "vite": "^8.2.2"
+  }
+}
